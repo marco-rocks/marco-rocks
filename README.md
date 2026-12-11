@@ -1,37 +1,20 @@
 ## Howdy Partner 👋
 
-I'm Marco, a data enthusiast based in Brazil
+**Machine Learning Engineer & Data Scientist** focused on taking data solutions from experimentation to production. Currently studying **Data Science for Business @ Fatec Votorantim** (Brazil).
 
-I mostly work on data science/analysis stuff, but, sometimes, I like to mess with some back-end development
+I bridge the gap between data modeling and software engineering—building end-to-end pipelines, REST APIs, containerized services, and system observability.
 
-In this profile you'll find most of my projects, experiments and things that I'm currently working on
+### 🎯 Focus Areas
+- **Machine Learning Engineering:** Model training, validation, feature engineering, and serving models via APIs.
+- **MLOps & Infrastructure:** Containerization, automated data pipelines, backend integration, and monitoring.
+- **Data Engineering & Analytics:** ETL workflows, relational databases, and business-driven metrics.
 
-In my free time, I like to create very bad jokes 🤪
+### 🛠️ Tech Stack
+- **ML & Data:** Python, Pandas, NumPy, Scikit-learn, SQL
+- **Backend & Deployment:** Flask, REST APIs, Docker, Git
+- **Databases:** PostgreSQL, MySQL, SQLite, MongoDB
+- **Observability & BI:** Zabbix, Grafana, Power BI, Streamlit
 
----
-
-## Tech Stack
-- Python, Pandas, NumPy, Flask
-- SQLite, MySQL, PostgreSQL
-- Excel, PowerBI, Zabbix, Grafana, Docker
-
----
-
-## Contact Me
-You can mail me at [marcot.dns@gmail.com](marcot.dns@gmail.com) or send me a DM at LinkedIn
-
-
-<!--
-**marco-rocks/marco-rocks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com/marcotduenas)
+- **Email:** marcot.dns@gmail.com
